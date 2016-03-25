@@ -1,0 +1,1 @@
+Michael's Footer, size 9.5W... I like Redwing boots since 2009
