@@ -11,10 +11,6 @@ I gather this **Wiki** would be about the repo. People build a cool software pro
 
 [ Check out this book You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS)
 
-Cras tempus sodales ligula, non consectetur ex rhoncus in. Nunc risus est, dignissim faucibus odio vitae, imperdiet fermentum orci. Aliquam in sem sed magna accumsan suscipit vitae quis risus. Donec lectus sapien, porta et tristique id, dictum sit amet ipsum. Quisque pellentesque elit a erat viverra, eu elementum enim mattis. Nulla venenatis turpis eu quam posuere, a feugiat est suscipit. Nulla ornare dui erat, congue accumsan libero pellentesque id. Proin non sodales justo. Aliquam eleifend nisi purus, sed cursus nunc bibendum eu. Quisque metus magna, pellentesque sed ipsum sit amet, viverra feugiat turpis. Duis rutrum sem hendrerit ullamcorper porta. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vestibulum a leo eu elit porta elementum eget ac augue. Proin interdum diam nec ultricies bibendum. Nullam quis enim lectus. Aenean odio mauris, tristique vitae massa vel, vulputate pretium sapien.
+### Learning Node, Angular, Mongo, TypeScript, GitHub, Docker, AWS, and a myriad of other skills and tools of a professional web developer
 
-Nulla facilisis tellus semper, suscipit urna vitae, venenatis nisi. Nam quis viverra lectus. Ut quis posuere mauris. Aenean id mi at quam mattis faucibus. In vel nulla ex. Aenean ultrices aliquam risus eget consequat. Fusce quis turpis at purus tempor sodales. Donec posuere pharetra bibendum. Donec ac ultrices dolor. In a condimentum mi.
-
-Curabitur vitae ipsum eu nunc bibendum pretium. Phasellus pulvinar lorem in placerat ullamcorper. Vivamus nec faucibus nisl, eget venenatis nibh. Pellentesque ornare ipsum in purus fringilla, vel vehicula libero feugiat. Aenean vel tempor mauris, accumsan rhoncus est. Quisque non sapien ut urna sollicitudin iaculis. Fusce pharetra finibus mi, vel feugiat dolor finibus ut. In libero nulla, iaculis at aliquet cursus, ultrices et nisi. Curabitur eu pulvinar leo. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent fringilla dui quis dapibus imperdiet.
-
-
+[Mapping Relational Databases and SQL to MongoDB](https://code.tutsplus.com/articles/mapping-relational-databases-and-sql-to-mongodb--net-35650)
